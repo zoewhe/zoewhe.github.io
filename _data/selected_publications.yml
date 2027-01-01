@@ -15,8 +15,6 @@
   links:
     - label: paper
       url: /files/He_Saha_Khosla_ICLR2027.pdf
-    - label: arXiv
-      url: https://arxiv.org/abs/2602.09225
 
 - title: "Seeing Through Words, Speaking Through Pixels: Deep Representational Alignment Between Vision and Language Models"
   authors: "**Zoe W. He**, Sean Trott, Meenakshi Khosla"
