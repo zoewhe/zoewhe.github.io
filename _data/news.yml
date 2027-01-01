@@ -1,6 +1,9 @@
 # News items for the home page, newest first. The first five show by default;
 # the rest appear behind "SHOW MORE". text is Markdown.
 
+- date: "2026"
+  text: "[Barycentric Alignment for Studying Variation in Representational Convergence Across Inputs](/files/He_Saha_Khosla_ICLR2027.pdf) is accepted at **ICLR 2027**!"
+
 - date: "04/2026"
   text: "Gave a research talk on representational alignment between vision and language models at **Cognition at the Shore**, UC San Diego."
 

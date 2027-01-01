@@ -8,11 +8,13 @@
   venue: "Under review"
   image: papers/benchmark.png
 
-- title: "Barycentric Alignment for Instance-Level Comparison of Neural Representations"
-  authors: "Shreya Saha\\*, **Zoe W. He\\***, Meenakshi Khosla"
-  venue: "Under review (\\* equal contribution)"
+- title: "Barycentric Alignment for Studying Variation in Representational Convergence Across Inputs"
+  authors: "**Zoe W. He\\***, Shreya Saha\\*, Meenakshi Khosla"
+  venue: "ICLR 2027, to appear (\\* equal contribution)"
   image: papers/instance_level.png
   links:
+    - label: paper
+      url: /files/He_Saha_Khosla_ICLR2027.pdf
     - label: arXiv
       url: https://arxiv.org/abs/2602.09225
 
@@ -41,7 +43,7 @@
       url: https://escholarship.org/uc/item/9cr3j67v
 
 - title: "Multiple and Subject-Specific Roles of Uncertainty in Reward-Guided Decision-Making"
-  authors: "Alexander Paunov, Maëva L'Hôtellier, Florent Meyniel, Dalin Guo, **Zoe W. He**, Angela J. Yu"
+  authors: "Alexander Paunov, Maëva L'Hôtellier, Dalin Guo, **Zoe W. He**, Angela J. Yu, Florent Meyniel"
   venue: "eLife Reviewed Preprint (2024)"
   image: papers/decision_making_elife.png
   links:
